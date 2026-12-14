@@ -1,0 +1,7 @@
+/.venv/
+/build/
+/results/
+/data/raw/
+/data/large_publication/
+__pycache__/
+*.pyc
