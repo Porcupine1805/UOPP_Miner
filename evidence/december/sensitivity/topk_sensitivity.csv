@@ -1,0 +1,13 @@
+dataset,reference,alternative,reference_size,alternative_size,common,jaccard,mean_abs_rank_shift
+beijing_temperature_exposure,strict,ties-31,87,100,79,0.7314814814814815,10.962025316455696
+beijing_temperature_exposure,strict,ties-47,87,100,80,0.7476635514018691,11.425
+beijing_temperature_exposure,strict,ties-83,87,100,80,0.7476635514018691,11.4375
+beijing_temperature_exposure,position,elapsed,94,94,94,1.0,0
+jena_temperature_humidity_observed,strict,ties-31,100,100,95,0.9047619047619048,3.4526315789473685
+jena_temperature_humidity_observed,strict,ties-47,100,100,94,0.8867924528301887,2.6702127659574466
+jena_temperature_humidity_observed,strict,ties-83,100,100,94,0.8867924528301887,3.0319148936170213
+jena_temperature_humidity_observed,position,elapsed,100,100,100,1.0,0
+household_voltage_energy,strict,ties-31,100,100,98,0.9607843137254902,0.9183673469387755
+household_voltage_energy,strict,ties-47,100,100,98,0.9607843137254902,0.6122448979591837
+household_voltage_energy,strict,ties-83,100,100,99,0.9801980198019802,0.7171717171717171
+household_voltage_energy,position,elapsed,100,100,100,1.0,0

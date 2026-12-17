@@ -1,0 +1,2 @@
+# Keep artifact bytes unchanged so SHA256SUMS.txt matches on every platform.
+* -text

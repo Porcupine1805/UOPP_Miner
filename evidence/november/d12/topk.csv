@@ -1,0 +1,3 @@
+dataset,miner,mode,pattern,length,support,utility_score,stability,score,ruob,occurrence_starts_1based
+"toy_uopp",growth,TOPK,3-2-1,3,3,52.000000000000000,0.60000000000000010,41.600000000000000,60.166666666666664,"4;9;10"
+"toy_uopp",growth,TOPK,4-3-2-1,4,1,25.500000000000000,0.0000000000000000,12.750000000000000,25.500000000000000,"9"

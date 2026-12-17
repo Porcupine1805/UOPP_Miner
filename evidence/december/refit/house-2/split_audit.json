@@ -1,0 +1,40 @@
+{
+  "house": "2",
+  "utc_bin_start": 1379455800,
+  "utc_bin_stop": 1410991800,
+  "cutoffs": {
+    "train_end": 1396800600,
+    "validation_end": 1403107800,
+    "train_threshold_wh": 488.17654938706625
+  },
+  "preparation": {
+    "raw_rows_seen": 2906670,
+    "flagged_or_invalid_rows": 16708,
+    "duplicate_or_backward_rows": 0,
+    "scheduled_bins": 52560,
+    "accepted_bins": 33711
+  },
+  "splits": {
+    "train": {
+      "n": 8615,
+      "positives": 862,
+      "prevalence": 0.10005803830528148,
+      "first_history": "2013-09-17T22:20:00+00:00",
+      "last_target": "2014-04-06T16:10:00+00:00"
+    },
+    "validation": {
+      "n": 10088,
+      "positives": 991,
+      "prevalence": 0.0982355273592387,
+      "first_history": "2014-04-06T17:40:00+00:00",
+      "last_target": "2014-06-18T16:10:00+00:00"
+    },
+    "test": {
+      "n": 12141,
+      "positives": 866,
+      "prevalence": 0.07132855613211432,
+      "first_history": "2014-06-18T16:20:00+00:00",
+      "last_target": "2014-09-17T22:10:00+00:00"
+    }
+  }
+}

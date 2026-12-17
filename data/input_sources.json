@@ -1,0 +1,56 @@
+{
+  "mining": [
+    {
+      "file": "data/raw/beijing_pm25.csv",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00381/PRSA_data_2010.1.1-2014.12.31.csv",
+      "sha256": "4127f868775e31b3956522adc0ec75af8937dde6a3896e8beed3a376c6d27f1c",
+      "bytes": 2010494
+    },
+    {
+      "file": "data/raw/household_power_consumption.txt",
+      "url": "https://archive.ics.uci.edu/static/public/235/individual+household+electric+power+consumption.zip",
+      "sha256": "4259c9d7ece5dbee9ab8d53682baac68d791c864f0f64a52b4043cb3b90894b7",
+      "bytes": 132960755,
+      "member": "household_power_consumption.txt"
+    },
+    {
+      "file": "data/raw/jena_climate_2009_2016.csv",
+      "url": "https://storage.googleapis.com/tensorflow/tf-keras-datasets/jena_climate_2009_2016.csv.zip",
+      "sha256": "9626d3964f7afb3fa94b6f3d3a0e92fe96e4a4477c31ed9875cc64d6717c129f",
+      "bytes": 43164220,
+      "member": "jena_climate_2009_2016.csv"
+    }
+  ],
+  "appliances": [
+    {
+      "file": "data/raw/energydata_complete.csv",
+      "url": "https://archive.ics.uci.edu/static/public/374/appliances%2Benergy%2Bprediction.zip",
+      "sha256": "2820bf712ad0275cb18b85a05250926100d8e65ebb9f4d2d016ca91ea152a25d",
+      "bytes": 11979363,
+      "member": "energydata_complete.csv"
+    }
+  ],
+  "refit": [
+    {
+      "file": "data/raw/refit_5063428/CLEAN_House1.csv",
+      "url": "https://zenodo.org/records/5063428/files/CLEAN_House1.csv?download=1",
+      "sha256": "15b8c60c0bf32f1fccfafae81a9bb04e1a24937cfb29840d5b955310df25ff30",
+      "bytes": 400840083,
+      "publisher_md5": "f5336d80c700f866af0d997ea8d39146"
+    },
+    {
+      "file": "data/raw/refit_5063428/CLEAN_House2.csv",
+      "url": "https://zenodo.org/records/5063428/files/CLEAN_House2.csv?download=1",
+      "sha256": "5e3b8b30734070692bb6ac12504a26f5a1394aabe050199a1f7b7c5f88065561",
+      "bytes": 325391201,
+      "publisher_md5": "13957fd139bf8f6ba8bceea36e85bb3d"
+    },
+    {
+      "file": "data/raw/refit_5063428/CLEAN_House3.csv",
+      "url": "https://zenodo.org/records/5063428/files/CLEAN_House3.csv?download=1",
+      "sha256": "3694186fd607a779d90dc34f834db908c152a86cfb0fd32e4bf009d86e444e97",
+      "bytes": 407273065,
+      "publisher_md5": "ab6e34ea386eb4563bfcb9762619dc8f"
+    }
+  ]
+}

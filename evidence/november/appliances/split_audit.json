@@ -1,0 +1,25 @@
+{
+  "target": "Wh from the six strictly future ten-minute intervals",
+  "cutoff_wh": 1318.000000000011,
+  "gaps": 0,
+  "splits": {
+    "train": {
+      "n": 10843,
+      "prevalence": 0.1000645577792124,
+      "first_decision": "2016-01-11T17:50:00",
+      "last_target": "2016-03-27T01:50:00"
+    },
+    "validation": {
+      "n": 3936,
+      "prevalence": 0.08460365853658537,
+      "first_decision": "2016-03-27T02:50:00",
+      "last_target": "2016-04-23T11:40:00"
+    },
+    "test": {
+      "n": 4923,
+      "prevalence": 0.06601665651025797,
+      "first_decision": "2016-04-23T12:40:00",
+      "last_target": "2016-05-27T18:00:00"
+    }
+  }
+}

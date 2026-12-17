@@ -1,0 +1,41 @@
+{
+  "sealed_utc": "2026-12-13T14:04:43.754528+00:00",
+  "decisions": {
+    "household--short-top20": {
+      "chosen_method": "growth",
+      "pilot_visit_drop": 0.6595744680851063,
+      "estimated_cache_bytes": 82610360,
+      "pilot_checkpoint_sha256": "eb48a67607a314ac4ab998c78db2bfa60f8477acdd13e1008f46222e2dbb9a4b"
+    },
+    "household--base": {
+      "chosen_method": "growth",
+      "pilot_visit_drop": 0.6114328413973473,
+      "estimated_cache_bytes": 115654504,
+      "pilot_checkpoint_sha256": "a99212b52eae544c8e42db9a5b24cc5e82d16e60182be29cff03727d90144e4d"
+    },
+    "beijing--short-top20": {
+      "chosen_method": "nobound",
+      "pilot_visit_drop": 0.07407407407407407,
+      "estimated_cache_bytes": 1352960,
+      "pilot_checkpoint_sha256": "26ee8f7d8ba90fd8d7712686708d7ee922d709ecc7e06a84c36ac372da3b492a"
+    },
+    "jena--base": {
+      "chosen_method": "growth",
+      "pilot_visit_drop": 0.4389423076923077,
+      "estimated_cache_bytes": 7910168,
+      "pilot_checkpoint_sha256": "1db30628f11410b9988afa93d1220330b4ce0ad9471b6ea31174a85b0ed458b1"
+    },
+    "beijing--base": {
+      "chosen_method": "nobound",
+      "pilot_visit_drop": 0.0,
+      "estimated_cache_bytes": 1894144,
+      "pilot_checkpoint_sha256": "d56c55e5e19925da2219d406ae59ddf3944dad76ae1d4de79abd4ff141dd831c"
+    },
+    "jena--short-top20": {
+      "chosen_method": "growth",
+      "pilot_visit_drop": 0.6148409893992932,
+      "estimated_cache_bytes": 5650120,
+      "pilot_checkpoint_sha256": "dcee14ea5d6b520bf6fb0b003d256384f51d76a425b16fe4553a636e734b17fc"
+    }
+  }
+}

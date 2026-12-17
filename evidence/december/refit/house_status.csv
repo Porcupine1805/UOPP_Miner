@@ -1,0 +1,4 @@
+house,status,reason,stage_details,train_n,train_positives,validation_n,validation_positives,test_n,test_positives
+1,unevaluable,single_class,test,17339,1734,9666,2,11319,0
+2,evaluated,,,8615,862,10088,991,12141,866
+3,evaluated,,,12910,1291,6092,553,11111,1723
